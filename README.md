@@ -1,0 +1,1 @@
+# ThermoPINN\n\n**ThermoPINN: Physics-Informed Neural Networks - PINN using JAX to model thermal distribution across simulated semiconductor wafers.**\n\n## Tech Stack\n- Python\n- JAX\n- PyTorch\n- SciPy\n

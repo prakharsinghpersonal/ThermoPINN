@@ -1,0 +1,5 @@
+version: '3'
+services:
+  simulator:
+    image: python:3.9
+    command: python src/pinn_model.py

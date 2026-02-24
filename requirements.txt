@@ -1,0 +1,6 @@
+jax
+jaxlib
+torch
+scipy
+numpy
+matplotlib
